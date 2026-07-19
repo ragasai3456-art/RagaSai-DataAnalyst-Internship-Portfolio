@@ -96,7 +96,7 @@ This experience strengthened my analytical thinking, technical skills, and abili
 # 📬 Connect With Me
 
 - **GitHub:** https://github.com/ragasai3456-art
-- **LinkedIn:** *(Add your LinkedIn profile link here)*
+- **LinkedIn:** https://www.linkedin.com/in/adem-raga-sai-a37821293/
 
 ---
 
