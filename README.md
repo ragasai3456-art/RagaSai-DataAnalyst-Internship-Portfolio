@@ -25,28 +25,28 @@ This portfolio showcases the projects I completed during the ApexPlanet Data Ana
 ### Task 1 – Data Cleaning
 Performed data cleaning by handling missing values, removing duplicates, and preparing the dataset for analysis.
 
-Repository: (Paste your Task 1 GitHub link here)
+Repository: https://github.com/ragasai3456-art/ApexPlanet-Task1-Data-Wrangling 
 
 ---
 
 ### Task 2 – Exploratory Data Analysis
 Performed exploratory data analysis using Python and SQL to discover trends and business insights.
 
-Repository: (Paste your Task 2 GitHub link here)
+Repository: https://github.com/ragasai3456-art/ApexPlanet-Task1-Data-Wrangling/tree/main/ApexPlanet_Task2
 
 ---
 
 ### Task 3 – Interactive Dashboard
 Developed an interactive Power BI dashboard with KPIs, charts, and slicers for business analysis.
 
-Repository: (Paste your Task 3 GitHub link here)
+Repository: https://github.com/ragasai3456-art/ApexPlanet-Task1-Data-Wrangling/tree/main/ApexPlanet_Task3
 
 ---
 
 ### Task 4 – Data Storytelling & Statistical Validation
 Created a business presentation and validated business insights using hypothesis testing.
 
-Repository: (Paste your Task 4 GitHub link here)
+Repository: https://github.com/ragasai3456-art/ApexPlanet-Task1-Data-Wrangling/tree/main/ApexPlanet_Task4
 
 ---
 
